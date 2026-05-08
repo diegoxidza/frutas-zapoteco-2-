@@ -1,0 +1,972 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicProject name="frutas_2" version="0.1.3">
+ <settings>
+  <title>Wi xhixi (chup)</title>
+  <revision description="created" date="5/2/26" />
+  <descriptors />
+  <meta_langs>es</meta_langs>
+  <descriptions>
+   <description language="es" />
+  </descriptions>
+  <license type="by-nc-sa" url="https://creativecommons.org/licenses/by-nc-sa/4.0" />
+ </settings>
+ <sequence>
+  <item id="start" name="001 PORTADA" />
+  <item name="002 PANT DE INFO" />
+  <item name="003 MEMORIA" />
+  <item name="004 ASOCIACIÓN SIMPLE" />
+  <item name="005 ASOCIACIÓN COMPLEJA 1" />
+  <item name="006 ASOCIACIÓN COMPLEJA 2" />
+  <item name="007 PANTALLA DE INFORMACIÓN NOM" />
+  <item name="008 MEMORIA I-A-T" />
+  <item name="009 ASOCIACIÓN SIMPLE" />
+  <item name="010 ASOCIACIÓN COMPLEJA" />
+  <item name="011 RESPUESTA ESCRITA" />
+  <item name="012 RESPUESTA ESCRITA 2" />
+  <item name="013 REPUESTA ESCRITA 3" />
+  <item name="014 RESPUESTA ESCRITA 4" />
+  <item name="015 ROMPECABEZAS" />
+ </sequence>
+ <activities>
+  <activity class="@panels.InformationScreen" name="001 PORTADA" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="HOY APRENDEREMOS EL NOMBRE DE LAS FRUTAS.mp3" />
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="677.0" cellHeight="615.0" border="true">
+    <style>
+     <font family="Comic Sans MS" size="48" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell txtAlign="middle,bottom" image="canasta 2222-resized.jpg">
+     <p>Wi xhixi kie yag gixi (chup)</p>
+    </cell>
+   </cells>
+  </activity>
+  <activity class="@panels.InformationScreen" name="002 PANT DE INFO" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="PULZA PARA SABER COMO SE LLAMA.mp3" />
+     <p>Pikichi kie inëznu bixa nazi</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="3" cols="2" cellWidth="373.0" cellHeight="225.0" border="true">
+    <style>
+     <font family="Comic Sans MS" size="72" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="2" rows="3" />
+    <cell image="chirimoya-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="CHIRIMOYA.mp3" />
+    </cell>
+    <cell image="MOQUILLO-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="MOQUILLO.mp3" />
+    </cell>
+    <cell image="guajinicuil-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAJINICUIL.mp3" />
+    </cell>
+    <cell image="guyabina-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAYABINA.mp3" />
+    </cell>
+    <cell image="GUAYABA_IMAGEN-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAYABA.mp3" />
+    </cell>
+    <cell image="36_12_Cana_v1_14mar-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="CAÑA.mp3" />
+    </cell>
+   </cells>
+  </activity>
+  <activity class="@memory.MemoryGame" name="003 MEMORIA" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="BUSCA SU PAR.mp3" />
+     <p>Bugilj bëchi</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="YA PUDISTE 2.mp3" />
+     <p>Chi guku'</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="354.0" cellHeight="323.0" border="true" id="primary">
+    <style>
+     <font family="Arial" size="17" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell image="chirimoya-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="CHIRIMOYA.mp3" />
+    </cell>
+    <cell image="MOQUILLO-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="MOQUILLO.mp3" />
+    </cell>
+    <cell image="guyabina-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAYABINA.mp3" />
+    </cell>
+    <cell image="GUAYABA_IMAGEN-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAYABA.mp3" />
+    </cell>
+    <cell image="guajinicuil-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAJINICUIL.mp3" />
+    </cell>
+    <cell image="36_12_Cana_v1_14mar-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="CAÑA.mp3" />
+    </cell>
+   </cells>
+   <scramble times="31" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@associations.SimpleAssociation" name="004 ASOCIACIÓN SIMPLE" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="BUSCA LO QUE ESCUCHAS 2.mp3" />
+     <p>Bugilj to rhyëninhu</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="YA PUDISTE 2.mp3" />
+     <p>Chi guku'</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="141.0" cellHeight="96.0" border="true" id="primary">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell>
+     <media type="PLAY_AUDIO" level="1" file="CHIRIMOYA.mp3" />
+    </cell>
+    <cell>
+     <media type="PLAY_AUDIO" level="1" file="MOQUILLO.mp3" />
+    </cell>
+    <cell>
+     <media type="PLAY_AUDIO" level="1" file="GUAYABINA.mp3" />
+    </cell>
+    <cell>
+     <media type="PLAY_AUDIO" level="1" file="GUAYABA.mp3" />
+    </cell>
+    <cell>
+     <media type="PLAY_AUDIO" level="1" file="GUAJINICUIL.mp3" />
+    </cell>
+    <cell>
+     <media type="PLAY_AUDIO" level="1" file="CAÑA.mp3" />
+    </cell>
+   </cells>
+   <cells rows="2" cols="3" cellWidth="210.0" cellHeight="234.0" border="true" id="secondary">
+    <style>
+     <font family="Arial" size="17" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell image="chirimoya-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="CHIRIMOYA.mp3" />
+    </cell>
+    <cell image="MOQUILLO-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="MOQUILLO.mp3" />
+    </cell>
+    <cell image="guyabina-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAYABINA.mp3" />
+    </cell>
+    <cell image="GUAYABA_IMAGEN-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAYABA.mp3" />
+    </cell>
+    <cell image="guajinicuil-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAJINICUIL.mp3" />
+    </cell>
+    <cell image="36_12_Cana_v1_14mar-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="CAÑA.mp3" />
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="AUB" />
+  </activity>
+  <activity class="@associations.ComplexAssociation" name="005 ASOCIACIÓN COMPLEJA 1" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="BUSCA LO QUE EMPIECE COMO FLOR.mp3" />
+     <p>Bugilj tu rhuzloo kamodla yëaj</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="YA PUDISTE 2.mp3" />
+     <p>Chi guku'</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="264.0" cellHeight="176.0" border="true" id="primary">
+    <style>
+     <font family="Arial" size="17" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell image="chirimoya-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="CHIRIMOYA.mp3" />
+    </cell>
+    <cell id="0" image="MOQUILLO-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="MOQUILLO.mp3" />
+    </cell>
+    <cell image="guyabina-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAYABINA.mp3" />
+    </cell>
+    <cell image="GUAYABA_IMAGEN-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAYABA.mp3" />
+    </cell>
+    <cell id="0" image="guajinicuil-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAJINICUIL.mp3" />
+    </cell>
+    <cell id="0" image="36_12_Cana_v1_14mar-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="CAÑA.mp3" />
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" cellWidth="271.0" cellHeight="240.0" border="true" id="secondary">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell image="12_4_flor_v1_24feb-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="FLOR.mp3" />
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="BUA" />
+  </activity>
+  <activity class="@associations.ComplexAssociation" name="006 ASOCIACIÓN COMPLEJA 2" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="BUCAS LO Q INIICE COMO BUHO.mp3" />
+     <p>Bugilj tu rhuzloo kamod ulhupa</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="YA PUDISTE 2.mp3" />
+     <p>Chi guku'</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="247.0" cellHeight="238.0" border="true" id="primary">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell image="36_12_Cana_v1_14mar-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="CAÑA.mp3" />
+    </cell>
+    <cell image="guajinicuil-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAJINICUIL.mp3" />
+    </cell>
+    <cell id="0" image="GUAYABA_IMAGEN-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAYABA.mp3" />
+    </cell>
+    <cell id="0" image="guyabina-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAYABINA.mp3" />
+    </cell>
+    <cell image="MOQUILLO-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="MOQUILLO.mp3" />
+    </cell>
+    <cell image="chirimoya-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="CHIRIMOYA.mp3" />
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" cellWidth="448.0" cellHeight="144.0" border="true" id="secondary">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell>
+     <style borderStroke="0.7" markerStroke="5.0">
+      <font family="Comic Sans MS" size="120" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="BUHO.mp3" />
+     <p>ulhupa</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="BUA" />
+  </activity>
+  <activity class="@panels.InformationScreen" name="007 PANTALLA DE INFORMACIÓN NOM" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="PULZA PARA SABER COMO SE ESCRIBE.mp3" />
+     <p>Pkichi kie inëznhu nakla rhbia</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="276.0" cellHeight="338.0" border="true">
+    <style>
+     <font family="Arial" size="17" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell id="0" txtAlign="middle,bottom" imgAlign="middle,top" image="chirimoya-resized2.jpg">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="CHIRIMOYA.mp3" />
+     <p>lebidzu</p>
+    </cell>
+    <cell id="1" txtAlign="middle,bottom" imgAlign="middle,top" image="MOQUILLO-resized1.jpg">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>yëjjerh</p>
+    </cell>
+    <cell id="2" txtAlign="middle,bottom" imgAlign="middle,top" image="guyabina-resized1.jpg">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="GUAYABINA.mp3" />
+     <p>uzinha</p>
+    </cell>
+    <cell id="3" txtAlign="middle,bottom" imgAlign="middle,top" image="GUAYABA_IMAGEN-resized2.jpg">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="GUAYABA.mp3" />
+     <p>uyëaj</p>
+    </cell>
+    <cell id="4" txtAlign="middle,bottom" imgAlign="middle,top" image="guajinicuil-resized2.jpg">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="GUAJINICUIL.mp3" />
+     <p>yëajtulh</p>
+    </cell>
+    <cell id="5" txtAlign="middle,bottom" imgAlign="middle,top" image="36_12_Cana_v1_14mar-resized1.jpg">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="CAÑA.mp3" />
+     <p>yëajtëj</p>
+    </cell>
+   </cells>
+  </activity>
+  <activity class="@memory.MemoryGame" name="008 MEMORIA I-A-T" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="BUSCA SU PAR.mp3" />
+     <p>Bugilj bëchi</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="YA PUDISTE 2.mp3" />
+     <p>Chi guku'</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="240.0" cellHeight="323.0" border="true" id="primary">
+    <style>
+     <font family="Comic Sans MS" size="72" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell id="0" txtAlign="middle,bottom" image="36_12_Cana_v1_14mar-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="CAÑA.mp3" />
+     <p>yëajtëj</p>
+    </cell>
+    <cell id="1" txtAlign="middle,bottom" image="chirimoya-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="CHIRIMOYA.mp3" />
+     <p>lebidzu</p>
+    </cell>
+    <cell id="2" txtAlign="middle,bottom" imgAlign="middle,top" image="MOQUILLO-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="MOQUILLO.mp3" />
+     <p>yëjjerh</p>
+    </cell>
+    <cell id="3" txtAlign="middle,bottom" image="guyabina-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAYABINA.mp3" />
+     <p>uzinha</p>
+    </cell>
+    <cell id="4" txtAlign="middle,bottom" image="guajinicuil-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAJINICUIL.mp3" />
+     <p>yëajtulh</p>
+    </cell>
+    <cell id="5" txtAlign="middle,bottom" image="GUAYABA_IMAGEN-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAYABA.mp3" />
+     <p>uyëaj</p>
+    </cell>
+   </cells>
+   <scramble times="31" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@associations.ComplexAssociation" name="009 ASOCIACIÓN SIMPLE" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="BUSCA COMO EMPIEZA.mp3" />
+     <p>Bugilj nakla rhuzloo</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="YA PUDISTE 2.mp3" />
+     <p>Chi guku'</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="3" cellWidth="374.0" cellHeight="435.0" border="true" id="primary">
+    <style>
+     <font family="Arial" size="17" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell id="1" txtAlign="middle,bottom" image="guajinicuil-resized2.jpg">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="GUAJINICUIL.mp3" />
+     <p>_ëajtulh</p>
+    </cell>
+    <cell id="2" txtAlign="middle,bottom" image="guyabina-resized1.jpg">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="GUAYABINA.mp3" />
+     <p>_zinha</p>
+    </cell>
+    <cell id="0" txtAlign="middle,bottom" image="chirimoya-resized2.jpg">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="CHIRIMOYA.mp3" />
+     <p>_ebidzu</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="3" cellWidth="235.0" cellHeight="190.0" border="true" id="secondary">
+    <style />
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell>
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>l</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>y</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>u</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="AUB" />
+  </activity>
+  <activity class="@associations.ComplexAssociation" name="010 ASOCIACIÓN COMPLEJA" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="BUSCA EN DONDE VA.mp3" />
+     <p>Bugilj gaxha rheaj </p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="YA PUDISTE 2.mp3" />
+     <p>Chi guku'</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="187.0" cellHeight="219.0" border="true" id="primary">
+    <style>
+     <font family="Comic Sans MS" size="72" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell id="0" txtAlign="middle,bottom" imgAlign="middle,top" image="guajinicuil-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAJINICUIL.mp3" />
+     <p>_ëajtulh</p>
+    </cell>
+    <cell id="2" txtAlign="middle,bottom" imgAlign="middle,top" image="guyabina-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAYABINA.mp3" />
+     <p>_zinha</p>
+    </cell>
+    <cell id="1" txtAlign="middle,bottom" imgAlign="middle,top" image="chirimoya-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="CHIRIMOYA.mp3" />
+     <p>_ebidzu</p>
+    </cell>
+    <cell id="2" txtAlign="middle,bottom" imgAlign="middle,top" image="GUAYABA_IMAGEN-resized2.jpg">
+     <media type="PLAY_AUDIO" level="1" file="GUAYABA.mp3" />
+     <p>_yëaj</p>
+    </cell>
+    <cell id="0" txtAlign="middle,bottom" imgAlign="middle,top" image="MOQUILLO-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="MOQUILLO.mp3" />
+     <p>_ëjjerh</p>
+    </cell>
+    <cell id="0" txtAlign="middle,bottom" imgAlign="middle,top" image="36_12_Cana_v1_14mar-resized1.jpg">
+     <media type="PLAY_AUDIO" level="1" file="CAÑA.mp3" />
+     <p>_ëajtëj</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="3" cellWidth="137.0" cellHeight="152.0" border="true" id="secondary">
+    <style>
+     <font family="Arial" size="17" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell>
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>y</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>l</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>u</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="BUA" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="011 RESPUESTA ESCRITA" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="ESCRIBE COMO EMPIEZA.mp3" />
+     <p>Bchhia nakla rhuzloo</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="YA PUDISTE 2.mp3" />
+     <p>Chi guku'</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="989.0" cellHeight="476.0" border="true" id="primary">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell id="0" txtAlign="left,middle" imgAlign="right,middle" image="guajinicuil-resized2.jpg">
+     <style>
+      <font family="Comic Sans MS" size="100" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>_ëajtul</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" cellWidth="141.0" cellHeight="226.0" border="true" id="answers">
+    <style>
+     <font family="Comic Sans MS" size="100" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell>
+     <style>
+      <font family="Comic Sans MS" size="100" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>y</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="BA" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="012 RESPUESTA ESCRITA 2" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="ESCRIBE COMO EMPIEZA.mp3" />
+     <p>Bchhia nakla rhuzloo</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="YA PUDISTE 2.mp3" />
+     <p>Chi guku'</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="1007.0" cellHeight="598.0" border="true" id="primary">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell id="0" txtAlign="left,middle" imgAlign="right,middle" image="guyabina-resized1.jpg">
+     <style>
+      <font family="Comic Sans MS" size="100" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>_zinha</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" cellWidth="134.0" cellHeight="264.0" border="true" id="answers">
+    <style>
+     <font family="Comic Sans MS" size="72" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell>
+     <style>
+      <font family="Comic Sans MS" size="100" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>u</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="BA" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="013 REPUESTA ESCRITA 3" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="ESCRIBE COMO EMPIEZA.mp3" />
+     <p>Bchhia nakla rhuzloo</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="YA PUDISTE 2.mp3" />
+     <p>Chi guku'</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="1035.0" cellHeight="598.0" border="true" id="primary">
+    <style>
+     <font family="Arial" size="17" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell id="0" txtAlign="left,middle" imgAlign="right,middle" image="36_12_Cana_v1_14mar-resized1.jpg">
+     <style>
+      <font family="Comic Sans MS" size="100" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>_ëajtëj</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" cellWidth="108.0" cellHeight="225.0" border="true" id="answers">
+    <style>
+     <font family="Comic Sans MS" size="100" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell>
+     <p>y</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="BA" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="014 RESPUESTA ESCRITA 4" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="ESCRIBE COMO EMPIEZA.mp3" />
+     <p>Bchhia nakla rhuzloo</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="YA PUDISTE 2.mp3" />
+     <p>Chi guku'</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="1071.0" cellHeight="598.0" border="true" id="primary">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell id="0" txtAlign="left,middle" imgAlign="right,middle" image="chirimoya-resized2.jpg">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>_ebidzu</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" cellWidth="141.0" cellHeight="132.0" border="true" id="answers">
+    <style>
+     <font family="Comic Sans MS" size="72" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell>
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>l</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="BA" />
+  </activity>
+  <activity class="@puzzles.DoublePuzzle" name="015 ROMPECABEZAS" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="UNE LA CANASTA.mp3" />
+     <p>Butsag ga'wi xhixi</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Comic Sans MS" size="72" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <media type="PLAY_AUDIO" level="1" file="SE ACABÓ.mp3" />
+     <p>Chi buchh</p>
+    </cell>
+   </messages>
+   <settings margin="8" dragCells="true" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="3" cols="3" border="true" image="canasta 2222-resized.jpg">
+    <style>
+     <font family="Arial" size="17" bold="true" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@ClassicJigSaw" cols="3" rows="3" />
+   </cells>
+   <scramble times="31" />
+   <layout position="AB" />
+  </activity>
+ </activities>
+ <mediaBag>
+  <media name="12_4_flor_v1_24feb-resized.jpg" file="12_4_flor_v1_24feb-resized.jpg" />
+  <media name="36_12_Cana_v1_14mar-resized1.jpg" file="36_12_cana_v1_14mar-resized1.jpg" />
+  <media name="canasta 2222-resized.jpg" file="canasta_2222-resized.jpg" />
+  <media name="chirimoya-resized2.jpg" file="chirimoya-resized2.jpg" />
+  <media name="guajinicuil-resized2.jpg" file="guajinicuil-resized2.jpg" />
+  <media name="GUAYABA_IMAGEN-resized2.jpg" file="guayaba_imagen-resized2.jpg" />
+  <media name="guyabina-resized1.jpg" file="guyabina-resized1.jpg" />
+  <media name="MOQUILLO-resized1.jpg" file="moquillo-resized1.jpg" />
+  <media name="BUCAS LO Q INIICE COMO BUHO.mp3" file="bucas_lo_q_iniice_como_buho.mp3" />
+  <media name="BUHO.mp3" file="buho.mp3" />
+  <media name="BUSCA COMO EMPIEZA.mp3" file="busca_como_empieza.mp3" />
+  <media name="BUSCA EN DONDE VA.mp3" file="busca_en_donde_va.mp3" />
+  <media name="BUSCA LO QUE EMPIECE COMO FLOR.mp3" file="busca_lo_que_empiece_como_flor.mp3" />
+  <media name="BUSCA LO QUE ESCUCHAS 2.mp3" file="busca_lo_que_escuchas_2.mp3" />
+  <media name="BUSCA SU PAR.mp3" file="busca_su_par.mp3" />
+  <media name="CAÑA.mp3" file="cana.mp3" />
+  <media name="CHIRIMOYA.mp3" file="chirimoya.mp3" />
+  <media name="ESCRIBE COMO EMPIEZA.mp3" file="escribe_como_empieza.mp3" />
+  <media name="FLOR.mp3" file="flor.mp3" />
+  <media name="GUAJINICUIL.mp3" file="guajinicuil.mp3" />
+  <media name="GUAYABA.mp3" file="guayaba.mp3" />
+  <media name="GUAYABINA.mp3" file="guayabina.mp3" />
+  <media name="HOY APRENDEREMOS EL NOMBRE DE LAS FRUTAS.mp3" file="hoy_aprenderemos_el_nombre_de_las_frutas.mp3" />
+  <media name="MOQUILLO.mp3" file="moquillo.mp3" />
+  <media name="PULZA PARA SABER COMO SE ESCRIBE.mp3" file="pulza_para_saber_como_se_escribe.mp3" />
+  <media name="PULZA PARA SABER COMO SE LLAMA.mp3" file="pulza_para_saber_como_se_llama.mp3" />
+  <media name="SE ACABÓ.mp3" file="se_acabo.mp3" />
+  <media name="UNE LA CANASTA.mp3" file="une_la_canasta.mp3" />
+  <media name="YA PUDISTE 2.mp3" file="ya_pudiste_2.mp3" />
+ </mediaBag>
+</JClicProject>
+
